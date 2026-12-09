@@ -1,134 +1,595 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="Eliud Maina.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Eliud Maina's professional culinary and hospitality career portfolio.">
+    <title>Eliud Maina | Culinary Professional Portfolio</title>
+
+    <link rel="stylesheet" href="Eliud Maina.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
-  <!-- Navbar -->
-  <nav>
-    <div class="logo">MyPortfolio</div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <img src="image/Eliud.jpg" alt="Eliud Maina" class="profile-pic">
-    <h1>Hi, I'm <span>Eliud Maina</span></h1>
-    <p>I help businesses grow through [your skill: web design / writing.]</p>
-    <a href="#contact">Hire Me</a>
-  </section>
+<!-- NAVIGATION -->
+<header class="header">
+    <nav class="navbar">
+        <a href="#home" class="logo">ELIUD <span>MAINA</span></a>
 
-  <!-- About -->
-  <section id="about">
-    <h2>About Me</h2>
-    <strong>
-    <p>
-      I’m Eliud Maina, a creative and results-driven professional passionate about helping 
-      businesses and individuals establish a strong digital presence. As a freelancer, I specialize in web design 
-      and content writing, delivering modern, responsive websites and clear, engaging content that connects with audiences.
-    </p>
-    <p>
-      I’m also focused on building my personal brand and growing into a versatile entrepreneur. With every project, 
-      I aim to combine professionalism, creativity, and strategy to provide real value. Whether you’re looking for a 
-      reliable partner to design your website, craft compelling content, or bring fresh ideas to your team, I’m here 
-      to help you achieve your goals.
-    </p> 
-    </strong>
-  </div>
+        <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#personal">Personal Profile</a></li>
+            <li><a href="#qualifications">Qualifications</a></li>
+            <li><a href="#training">Training</a></li>
+            <li><a href="#evidence">Practical Evidence</a></li>
+            <li><a href="#recommendation">Recommendation</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- HOME / COVER PAGE -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="subtitle">PROFESSIONAL CAREER PORTFOLIO</p>
+
+        <h1>ELIUD <span>MAINA</span></h1>
+
+        <h2>Culinary & Hospitality Professional</h2>
+
+        <p>
+            A dedicated hospitality professional with practical
+            experience in a professional hotel kitchen environment.
+            Passionate about culinary development, food preparation,
+            kitchen operations and continuous professional growth.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#personal" class="btn primary-btn">
+                Explore My Portfolio
+            </a>
+
+            <a href="#evidence" class="btn secondary-btn">
+                View Practical Work
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="image/Eliud.jpg" alt="Eliud Maina">
+    </div>
+
 </section>
 
-  <!-- Services -->
-  <section id="services">
-    <h2>Services</h2>
-    <div class="services-list">
-     <div class="service">
-  <i class="fas fa-laptop-code service-icon"></i>
-  <h3>Web Design</h3>
-  <p>
-    I design modern, responsive, and user-friendly websites tailored to businesses and personal brands. 
-    From professional portfolios to e-commerce stores, I create websites that not only look great but also drive results. 
-    <br><br>
-    <a href="https://desper-jpg.github.io/42k-shoe-shop/" class="service-link">See my 42K Shoe Shop project →</a>
-  </p>
-</div>
 
-      <div class="service">
-        <i class="fas fa-pen-nib"></i>
-        <h3>Content Writing</h3>
-        <p>Clear, engaging content that connects with your audience.</p>
-      </div>
+<!-- SECTION 1: PERSONAL AND ADMINISTRATIVE INFORMATION -->
+<section class="section" id="personal">
+
+    <div class="section-heading">
+        <p>SECTION ONE</p>
+        <h2>Administrative & Personal Information</h2>
+        <span></span>
     </div>
-  </section>
 
-  <!-- Projects -->
-  <section id="projects">
-    <h2>My Projects</h2>
-    <div class="project-list">
-      <div class="project">
-       <img src="image/42k-Image-Shoe-Shop.jpg" alt="42K Shoe Shop">
-  <h3>42K Shoe Shop</h3>
-  <p>An e-commerce website showcasing modern, responsive design with cart functionality.</p>
-      </div>
-      <div class="content-sample">
-    <h3>Sample Blog Post</h3>
-    <p><strong>Title:</strong> Why Every Business Needs a Website in 2025</p>
-    <p>
-      In today’s fast-changing digital world, a website is more than just an online presence — it’s the foundation of your brand.
-    </p>
-    <ul>
-      <li>Build credibility – customers trust brands that look professional online.</li>
-      <li>Reach more people – a website works 24/7, attracting new clients anytime.</li>
-      <li>Showcase products/services – modern websites highlight your unique value.</li>
-      <li>Increase sales – with e-commerce features, you can sell directly online.</li>
-    </ul>
-    <p>
-      Whether you’re a startup or a growing business, having a modern, responsive website can be the difference between being noticed and being forgotten.
-    </p>
-  </div>
+    <div class="profile-container">
 
-  <div class="content-sample">
-    <h3>Sample Product Description</h3>
-    <p><strong>Product:</strong> Nike ZoomX Running Shoes</p>
-    <p>
-      Step into the future of running with the <strong>Nike ZoomX</strong> — engineered for speed, comfort, and style.
-    </p>
-    <ul>
-      <li>✅ Lightweight design keeps you moving effortlessly.</li>
-      <li>✅ Breathable mesh fabric for all-day comfort.</li>
-      <li>✅ Cushioned sole absorbs impact and protects your stride.</li>
-      <li>✅ Perfect for athletes, fitness lovers, and casual wear.</li>
-    </ul>
-    <p>
-      Available now at <strong>42K Shoe Shop</strong>. Run faster. Look better.
-    </p>
-  </div>
+        <div class="profile-card">
+
+            <h3>Personal Particulars</h3>
+
+            <div class="profile-details">
+
+                <p><strong>Full Name:</strong> Eliud Maina</p>
+
+                <p><strong>Nationality:</strong> Kenyan</p>
+
+                <p><strong>Location:</strong> Nairobi, Kenya</p>
+
+                <p><strong>Phone:</strong> +254794375020</p>
+
+                <p><strong>Email:</strong> mainaeliud2392@gmail.com</p>
+
+                <p><strong>Current Profession:</strong>
+                Kitchen Steward / Hospitality Professional</p>
+
+                <p><strong>Current Workplace:</strong>
+                Villa Rosa Kempinski Nairobi</p>
+
+                <p><strong>Employment Period:</strong> July 2022 – Present</p>
+
+                <p><strong>National ID Number:</strong>
+                [Enter privately in your offline portfolio copy]</p>
+
+            </div>
+
+        </div>
+
+        <div class="profile-card">
+
+            <h3>Professional Profile</h3>
+
+            <p>
+                I am a dedicated hospitality professional with
+                experience working in a five-star hotel kitchen
+                environment at Villa Rosa Kempinski Nairobi.
+
+                My professional experience has exposed me to
+                kitchen operations, food preparation support,
+                hygiene standards, sanitation and teamwork.
+
+                I am committed to developing my culinary knowledge,
+                improving my practical skills and building a successful
+                career in the food production and hospitality industry.
+            </p>
+
+        </div>
+
     </div>
-  </section>
 
-  <!-- Contact -->
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <form id="contactForm">
-      <input type="text" id="name" placeholder="Your Name" required />
-      <input type="email" id="email" placeholder="Your Email" required />
-      <textarea id="message" placeholder="Your Message" required></textarea>
-      <button type="submit">Send</button>
-    </form>
-  </section>
 
-  <footer>
-    <p>&copy; 2025 Your Name. All rights reserved.</p>
-  </footer>
+    <!-- UPDATED CV -->
 
-  <script src="script.js"></script>
+    <div class="cv-container">
+
+        <div class="cv-heading">
+            <h3>My Updated Curriculum Vitae</h3>
+
+            <p>
+                A summary of my professional experience,
+                educational background and skills.
+            </p>
+        </div>
+
+        <div class="cv-content">
+
+            <h4>Career Objective</h4>
+
+            <p>
+                To develop a successful career in the culinary
+                and hospitality industry by applying my practical
+                experience, professional discipline and commitment
+                to quality service while continuously improving
+                my culinary competencies.
+            </p>
+
+            <h4>Work Experience</h4>
+
+            <h5>Villa Rosa Kempinski Nairobi</h5>
+
+            <p><strong>Position:</strong> Kitchen Steward</p>
+            <p><strong>Period:</strong> July 2022 – Present</p>
+
+            <ul>
+                <li>Supporting daily kitchen operations.</li>
+                <li>Maintaining kitchen cleanliness and sanitation.</li>
+                <li>Supporting chefs during food production activities.</li>
+                <li>Maintaining proper kitchen hygiene practices.</li>
+                <li>Working with kitchen teams to maintain operational standards.</li>
+            </ul>
+
+            <h4>Education</h4>
+
+            <ul>
+                <li>Primary Education – Ntani Primary School.</li>
+                <li>Secondary Education – Mpukoni High School.</li>
+                <li>Computer Training – Craft Silicon Nairobi.</li>
+                <li>Web Development Studies – [Confirm institution and status].</li>
+            </ul>
+
+            <h4>Professional Training</h4>
+
+            <ul>
+                <li>ISO-related training – Villa Rosa Kempinski [Confirm exact certificate].</li>
+                <li>Additional workplace training – [Add details].</li>
+            </ul>
+
+            <h4>Key Skills</h4>
+
+            <ul>
+                <li>Kitchen hygiene and sanitation.</li>
+                <li>Kitchen operations and organization.</li>
+                <li>Food preparation support.</li>
+                <li>Teamwork and communication.</li>
+                <li>Time management.</li>
+                <li>Attention to detail.</li>
+            </ul>
+
+        </div>
+
+        <a href="documents/CV.pdf" class="btn primary-btn"
+        target="_blank">
+            <i class="fas fa-file-pdf"></i> View / Download Full CV
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION 2: QUALIFICATIONS AND SELF ASSESSMENT -->
+<section class="section dark-section" id="qualifications">
+
+    <div class="section-heading">
+        <p>SECTION TWO</p>
+        <h2>Qualifications, Mapping & Self-Assessment</h2>
+        <span></span>
+    </div>
+
+    <div class="content-card">
+
+        <h3>My Journey into the Culinary Profession</h3>
+
+        <p>
+            My journey in the hospitality industry began through
+            my interest in kitchen operations and the opportunity
+            to work in a professional hotel environment.
+
+            Working at Villa Rosa Kempinski Nairobi has given me
+            exposure to professional kitchen operations, food
+            preparation support, hygiene, sanitation and the
+            importance of teamwork.
+
+            Through working alongside experienced chefs, I have
+            continued learning about kitchen responsibilities,
+            professional standards and the skills required in
+            culinary operations.
+
+            My ambition is to continue developing my practical
+            abilities and advance my career in the culinary field.
+        </p>
+
+    </div>
+
+
+    <div class="content-card">
+
+        <h3>Qualification and Competency Mapping</h3>
+
+        <p>
+            This section connects my education, workplace experience
+            and training to the competencies required in hospitality.
+        </p>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Competency Area</th>
+                        <th>Knowledge / Experience</th>
+                        <th>Evidence</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Kitchen Hygiene</td>
+                        <td>Kitchen cleanliness and sanitation practices.</td>
+                        <td>Workplace evidence and training records.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Food Preparation</td>
+                        <td>Exposure to food production and preparation support.</td>
+                        <td>Practical photographs and supervisor assessment.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Kitchen Operations</td>
+                        <td>Daily kitchen duties and organization.</td>
+                        <td>Work experience records.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Teamwork</td>
+                        <td>Working alongside chefs and kitchen colleagues.</td>
+                        <td>Workplace experience.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Professional Development</td>
+                        <td>Workplace learning and professional training.</td>
+                        <td>Certificates and training records.</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+    <div class="content-card">
+
+        <h3>Personal Self-Assessment</h3>
+
+        <p>
+            Through my experience in the hospitality industry,
+            I have developed an understanding of the importance
+            of discipline, teamwork, hygiene and responsibility
+            in a professional kitchen.
+
+            I consider myself hardworking, committed and willing
+            to learn. Working in a five-star hotel environment
+            has helped me appreciate professional standards and
+            the importance of delivering quality work.
+
+            I recognize that I still have areas to improve,
+            particularly in advanced food production, cooking
+            techniques, recipe development and food presentation.
+
+            My goal is to gain more practical training, strengthen
+            my culinary knowledge and progress professionally
+            within the hospitality industry.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION 3: TRAINING RECORDS -->
+<section class="section" id="training">
+
+    <div class="section-heading">
+        <p>SECTION THREE</p>
+        <h2>Formal & Informal Training Records</h2>
+        <span></span>
+    </div>
+
+    <div class="training-grid">
+
+        <div class="training-card">
+
+            <i class="fas fa-graduation-cap"></i>
+
+            <h3>Formal Training</h3>
+
+            <p>
+                This section contains my recognized academic
+                qualifications and professional certificates.
+            </p>
+
+            <ul>
+                <li>Primary School Certificate.</li>
+                <li>Secondary School Certificate.</li>
+                <li>Computer Training Certificate.</li>
+                <li>Professional ISO Certificate – [Confirm title].</li>
+                <li>Other recognized qualifications.</li>
+            </ul>
+
+            <a href="documents/education-certificate.pdf"
+            target="_blank" class="btn primary-btn">
+                View Education Certificates
+            </a>
+
+        </div>
+
+
+        <div class="training-card">
+
+            <i class="fas fa-chalkboard-teacher"></i>
+
+            <h3>Informal Training</h3>
+
+            <p>
+                Learning and skills gained through practical
+                workplace experience, observation and guidance
+                from experienced chefs.
+            </p>
+
+            <ul>
+                <li>On-the-job kitchen training.</li>
+                <li>Learning from experienced chefs.</li>
+                <li>Kitchen hygiene practices.</li>
+                <li>Food preparation experience.</li>
+                <li>Teamwork and kitchen coordination.</li>
+            </ul>
+
+            <a href="documents/training-certificates.pdf"
+            target="_blank" class="btn primary-btn">
+                View Training Records
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION 4: WORK AND PRACTICAL EVIDENCE -->
+<section class="section dark-section" id="evidence">
+
+    <div class="section-heading">
+        <p>SECTION FOUR</p>
+        <h2>Work & Practical Evidence</h2>
+        <span></span>
+    </div>
+
+    <p class="section-intro">
+        This section showcases my practical experience,
+        workplace activities and evidence of my professional
+        development in the hospitality industry.
+    </p>
+
+
+    <!-- PHOTOGRAPHS -->
+
+    <h3 class="evidence-heading">Practical Work Photographs</h3>
+
+    <div class="evidence-grid">
+
+        <div class="evidence-card">
+
+            <img src="image/kitchen-work1.jpg"
+            alt="Kitchen practical work">
+
+            <div class="evidence-info">
+                <h3>Kitchen Operations</h3>
+                <p>
+                    [Describe the kitchen task, your role
+                    and the skills demonstrated.]
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="evidence-card">
+
+            <img src="image/kitchen-work2.jpg"
+            alt="Food preparation">
+
+            <div class="evidence-info">
+                <h3>Food Preparation</h3>
+                <p>
+                    [Describe the food preparation activity
+                    and the techniques involved.]
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="evidence-card">
+
+            <img src="image/food-presentation.jpg"
+            alt="Food presentation">
+
+            <div class="evidence-info">
+                <h3>Food Presentation</h3>
+                <p>
+                    [Describe your involvement in food
+                    presentation or production.]
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- VIDEOS -->
+
+    <h3 class="evidence-heading">Practical Work Videos</h3>
+
+    <div class="video-grid">
+
+        <div class="video-card">
+
+            <video controls preload="metadata">
+                <source src="videos/kitchen-practice.mp4"
+                type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <h3>Kitchen Practical Activities</h3>
+
+            <p>[Describe what is demonstrated in this video.]</p>
+
+        </div>
+
+
+        <div class="video-card">
+
+            <video controls preload="metadata">
+                <source src="videos/food-preparation.mp4"
+                type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <h3>Food Preparation Techniques</h3>
+
+            <p>[Describe the practical skills demonstrated.]</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION 5: RECOMMENDATION -->
+<section class="section" id="recommendation">
+
+    <div class="section-heading">
+        <p>SECTION FIVE</p>
+        <h2>Professional Recommendation</h2>
+        <span></span>
+    </div>
+
+    <div class="recommendation-card">
+
+        <i class="fas fa-file-signature"></i>
+
+        <h3>Recommendation from Human Resources</h3>
+
+        <p>
+            This section contains my official recommendation
+            letter from the Human Resources department at
+            Villa Rosa Kempinski Nairobi.
+
+            The recommendation provides an independent
+            assessment of my professional conduct, workplace
+            experience, discipline and contribution to the
+            organization.
+        </p>
+
+        <a href="documents/recommendation.pdf"
+        target="_blank" class="btn primary-btn">
+
+            <i class="fas fa-file-pdf"></i>
+            View Recommendation Letter
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <h2>ELIUD MAINA</h2>
+
+    <p>Culinary & Hospitality Professional</p>
+
+    <p>
+        Email: mainaeliud2392@gmail.com
+    </p>
+
+    <p>
+        Phone: +254794375020
+    </p>
+
+    <p class="copyright">
+        &copy; 2026 Eliud Maina. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
 </body>
 </html>
+
