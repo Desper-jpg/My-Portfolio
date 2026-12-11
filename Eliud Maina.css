@@ -277,13 +277,68 @@ footer {
     padding: 13px;
     font-size: 12px;
 }
-/* Reduce practical work photographs */
+
+/* =================================
+   PRACTICAL WORK PHOTO GALLERY
+================================= */
+
+.evidence-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.evidence-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border: 1px solid #e5e7eb;
+}
+
 .evidence-card img {
     width: 100%;
-    height: 140px;
+    height: 170px;
     object-fit: cover;
-    border-radius: 5px;
+    display: block;
 }
+
+.evidence-info {
+    padding: 13px;
+}
+
+.evidence-info h3 {
+    font-size: 15px;
+    color: #12304a;
+    margin-bottom: 7px;
+}
+
+.evidence-info p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .evidence-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .evidence-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .evidence-card img {
+        height: 200px;
+    }
+}
+
 /* =========================
    MOBILE RESPONSIVENESS
 ========================= */
